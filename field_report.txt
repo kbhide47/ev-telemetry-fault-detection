@@ -1,0 +1,132 @@
+=================================================================
+       EULER MOTORS — FIELD FAILURE ANALYSIS REPORT
+=================================================================
+  Report Generated : 2026-06-1 05:30:26
+  Prepared By      : Kasturi Anant Bhide
+=================================================================
+
+  SECTION 1 — SUMMARY
+  ---------------------------------------------
+  Total Telemetry Readings : 20
+  Total Faults Detected    : 16
+  Critical Faults          : 7
+  Affected Vehicles        : 3
+
+  SECTION 2 — VEHICLE-WISE FAULT SUMMARY
+  ---------------------------------------------
+  Vehicle ID      City         Fleet      Total    Critical
+  -------------------------------------------------------
+  EUL-MH-002      Pune         FLEET-A    6        3
+  EUL-MH-001      Mumbai       FLEET-A    4        2
+  EUL-DL-001      Delhi        FLEET-B    6        2
+
+  SECTION 3 — FAULT TYPE BREAKDOWN
+  ---------------------------------------------
+
+  Fault Type  : BATTERY_DROP
+  Severity    : WARNING
+  Occurrences : 8
+  Avg Value   : 15.35  |  Max Value : 24.39
+
+  Fault Type  : LOW_BATTERY
+  Severity    : CRITICAL
+  Occurrences : 5
+  Avg Value   : 11.98  |  Max Value : 14.86
+
+  Fault Type  : MOTOR_OVERHEAT
+  Severity    : CRITICAL
+  Occurrences : 2
+  Avg Value   : 94.69  |  Max Value : 100.08
+
+  Fault Type  : OVERSPEED
+  Severity    : WARNING
+  Occurrences : 1
+  Avg Value   : 62.32  |  Max Value : 62.32
+
+
+  SECTION 4 — DETAILED FAULT LOG (Latest 10)
+  ---------------------------------------------
+
+  ── Fault #16 ──────────────────────────────────
+  Vehicle         : EUL-MH-002
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : BATTERY_DROP  [WARNING]
+  Observed Value  : 13.42  (Threshold: 25.0)
+  Probable Cause  : Battery approaching low charge or higher-than-expected consumption
+  Recommended Action: Route vehicle to nearest charging point. Monitor discharge rate over next 3 trips.
+
+  ── Fault #15 ──────────────────────────────────
+  Vehicle         : EUL-MH-002
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : LOW_BATTERY  [CRITICAL]
+  Observed Value  : 13.42  (Threshold: 15.0)
+  Probable Cause  : Battery not charged before dispatch or excessive load draining charge
+  Recommended Action: Immediately return vehicle to charging station. Check battery health report and inspect BMS logs.
+
+  ── Fault #14 ──────────────────────────────────
+  Vehicle         : EUL-MH-002
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : BATTERY_DROP  [WARNING]
+  Observed Value  : 24.39  (Threshold: 25.0)
+  Probable Cause  : Battery approaching low charge or higher-than-expected consumption
+  Recommended Action: Route vehicle to nearest charging point. Monitor discharge rate over next 3 trips.
+
+  ── Fault #13 ──────────────────────────────────
+  Vehicle         : EUL-MH-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : MOTOR_OVERHEAT  [CRITICAL]
+  Observed Value  : 100.08  (Threshold: 85.0)
+  Probable Cause  : Prolonged high-speed operation or motor cooling system failure
+  Recommended Action: Stop vehicle and allow motor to cool. Inspect cooling fins and thermal sensors. Escalate to R&D if recurring.
+
+  ── Fault #12 ──────────────────────────────────
+  Vehicle         : EUL-MH-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : BATTERY_DROP  [WARNING]
+  Observed Value  : 20.87  (Threshold: 25.0)
+  Probable Cause  : Battery approaching low charge or higher-than-expected consumption
+  Recommended Action: Route vehicle to nearest charging point. Monitor discharge rate over next 3 trips.
+
+  ── Fault #11 ──────────────────────────────────
+  Vehicle         : EUL-DL-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : BATTERY_DROP  [WARNING]
+  Observed Value  : 10.43  (Threshold: 25.0)
+  Probable Cause  : Battery approaching low charge or higher-than-expected consumption
+  Recommended Action: Route vehicle to nearest charging point. Monitor discharge rate over next 3 trips.
+
+  ── Fault #10 ──────────────────────────────────
+  Vehicle         : EUL-DL-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : LOW_BATTERY  [CRITICAL]
+  Observed Value  : 10.43  (Threshold: 15.0)
+  Probable Cause  : Battery not charged before dispatch or excessive load draining charge
+  Recommended Action: Immediately return vehicle to charging station. Check battery health report and inspect BMS logs.
+
+  ── Fault #9 ──────────────────────────────────
+  Vehicle         : EUL-DL-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : OVERSPEED  [WARNING]
+  Observed Value  : 62.32  (Threshold: 55.0)
+  Probable Cause  : Driver exceeding speed limit or throttle sensor malfunction
+  Recommended Action: Issue driver advisory. Check throttle response and speed limiter calibration.
+
+  ── Fault #8 ──────────────────────────────────
+  Vehicle         : EUL-DL-001
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : BATTERY_DROP  [WARNING]
+  Observed Value  : 17.65  (Threshold: 25.0)
+  Probable Cause  : Battery approaching low charge or higher-than-expected consumption
+  Recommended Action: Route vehicle to nearest charging point. Monitor discharge rate over next 3 trips.
+
+  ── Fault #7 ──────────────────────────────────
+  Vehicle         : EUL-MH-002
+  Timestamp       : 2026-06-16 05:30:26
+  Fault Type      : MOTOR_OVERHEAT  [CRITICAL]
+  Observed Value  : 89.31  (Threshold: 85.0)
+  Probable Cause  : Prolonged high-speed operation or motor cooling system failure
+  Recommended Action: Stop vehicle and allow motor to cool. Inspect cooling fins and thermal sensors. Escalate to R&D if recurring.
+
+=================================================================
+  END OF REPORT
+=================================================================
